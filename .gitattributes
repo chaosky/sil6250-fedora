@@ -1,0 +1,4 @@
+# Preserve the exact upstream bytes checked by vendor/sil6250/SHA256SUMS.
+vendor/sil6250/** -text
+vendor/sil6250/LICENSE -whitespace
+LICENSES/*.txt -text -whitespace

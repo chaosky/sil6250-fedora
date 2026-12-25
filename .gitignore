@@ -1,0 +1,7 @@
+/results/
+/build/
+/dist/
+/ffi/target/
+/ffi/target-*.log
+__pycache__/
+/physical/sil6250-check

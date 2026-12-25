@@ -1,0 +1,17 @@
+[package]
+name = "sil6250-ffi"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+publish = false
+
+[lib]
+name = "sil6250_ffi"
+crate-type = ["staticlib"]
+
+[dependencies]
+sil6250 = { path = "../vendor/sil6250/sil6250" }
+libc = "0.2"
+
+[profile.release]
+panic = "unwind"

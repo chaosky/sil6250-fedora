@@ -1,0 +1,30 @@
+SIL6250 Fedora component licenses
+Copyright (c) 2026 chaosky
+
+This repository licenses original work by component. Each license applies
+only to the files listed below or covered by its default rule. You cannot
+choose a single license for the whole project. Third-party components
+retain their original notices and terms. See THIRD_PARTY_NOTICES.md.
+
+GPL-2.0-only (GNU General Public License, version 2 only)
+  - Core code, interfaces, and component configuration in ffi/ and include/
+  - native/sil6250.c and physical/check.c
+  - C and Rust test code in tests/ and its subdirectories
+
+MIT
+  - Original tools and configuration in scripts/
+  - Scripts and RPM spec files in packaging/
+  - physical/Makefile, physical/report.py, and physical/test_report.py
+  - native/overlay.py
+  - Shell scripts (.sh) in tests/ and its subdirectories
+
+Original documentation, repository-level configuration, and checksum
+manifests default to MIT. All other original program code defaults to
+GPL-2.0-only. Explicit license notices in individual files take precedence.
+The licenses of build scripts and spec files do not change the licenses
+of the components they package.
+
+See LICENSES/GPL-2.0-only.txt and LICENSES/MIT.txt for the full texts.
+LICENSES/LGPL-2.1-or-later.txt accompanies the third-party notices.
+
+For the Chinese translation, see LICENSE.zh.md.
